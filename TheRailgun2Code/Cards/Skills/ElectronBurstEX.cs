@@ -15,7 +15,7 @@ namespace TheRailgun2.TheRailgun2Code.Cards;
 
 public class ElectronBurstEx() : TheRailgun2Card(1,
     CardType.Skill, CardRarity.Ancient,
-    TargetType.Self)
+    TargetType.Self), ITomeCard
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [

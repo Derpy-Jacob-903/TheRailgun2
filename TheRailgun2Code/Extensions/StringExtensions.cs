@@ -12,7 +12,7 @@ public static class StringExtensions
 
     public static string CardImagePath(this string path)
     {
-        path = Path.Join(RailgunTwoMainFile.ModId, "images", "card_portraits", path, "_p");
+        path = Path.Join(RailgunTwoMainFile.ModId, "images", "card_portraits", path);
         if (ResourceLoader.Exists(path)) return path;
 
         RailgunTwoMainFile.Logger.Info("Could not find card image path: " + path);
@@ -21,7 +21,7 @@ public static class StringExtensions
 
     public static string BigCardImagePath(this string path)
     {
-        path = Path.Join(RailgunTwoMainFile.ModId, "images", "card_portraits", path, "_p");
+        path = Path.Join(RailgunTwoMainFile.ModId, "images", "card_portraits", path);
         if (ResourceLoader.Exists(path)) return path;
 
         RailgunTwoMainFile.Logger.Info("Could not find big card image path: " + path);

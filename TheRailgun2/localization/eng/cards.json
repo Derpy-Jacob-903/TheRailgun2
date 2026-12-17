@@ -207,7 +207,7 @@
   "THERAILGUN2-FUSION_BOLT.title": "Fusion Bolt",
   "THERAILGUN2-FUSION_BOLT.description": "Deal {CalculatedDamage:diff()} damage.\nDeals {ExtraDamage:diff()} additional damage for ALL your cards that [gold]Spend[/gold] Orbs.",
   "THERAILGUN2-LIGHTNING_SPEED_NEW.title": "Lightning Speed",
-  "THERAILGUN2-LIGHTNING_SPEED_NEW.description": "Deal {Damage:diff()} Damage.\n[gold]Exhaust[/gold] 1 card.\nAdd a copy of the [gold]Exhausted[/gold] card to your [gold]Draw Pile[/gold] {IfUpgraded:show:and [gold]Discard Pile[/gold]|}.",
+  "THERAILGUN2-LIGHTNING_SPEED_NEW.description": "Deal {Damage:diff()} damage.\n[gold]Exhaust[/gold] 1 card.\nAdd a copy of the [gold]Exhausted[/gold] card to your [gold]Draw Pile[/gold] {IfUpgraded:show:and [gold]Discard Pile[/gold]|}.",
   "THERAILGUN2-PERSISTING_BOLT.title": "Persisting Bolt",
   "THERAILGUN2-PERSISTING_BOLT.description": "Deal {Damage:diff()} damage.\\nAdd a copy of this card into your [gold]Discard Pile[/gold].",
   "THERAILGUN2-LIGHTNING_SHOCK.title": "Lightning Shock",
