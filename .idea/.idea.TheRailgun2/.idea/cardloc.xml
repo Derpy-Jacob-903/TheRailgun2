@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CardLocSettings">
+    <modules>
+      <module localizationBase="TheRailgun2/localization/eng" projectId="Therailgun2">
+        <presets>
+          <preset id="card" markers="TheRailgun2Card,CustomCardModel,SpendCard">
+            <files>
+              <file name="cards" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+          <preset id="power" markers="TheRailgun2Power,CustomPowerModel">
+            <files>
+              <file name="powers" fields="title,description,smartDescription" />
+            </files>
+          </preset>
+          <preset id="relics" markers="TheRailgun2Relic">
+            <files>
+              <file name="relics" fields="title,description,flavor" />
+            </files>
+          </preset>
+        </presets>
+      </module>
+    </modules>
+  </component>
+</project>

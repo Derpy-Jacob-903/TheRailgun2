@@ -75,7 +75,7 @@
             <Private>false</Private>
         </Reference>
 
-        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.4.8" PrivateAssets="All" />
+        <PackageReference Include="Alchyr.Sts2.BaseLib" Version="3.4.10" PrivateAssets="All" />
         <PackageReference Include="Alchyr.Sts2.ModAnalyzers" Version="0.2.1" />
         <PackageReference Include="Krafs.Publicizer" Version="2.3.0" PrivateAssets="All"/>
         <AdditionalFiles Include="TheRailgun2/localization/**/*.json"/>
@@ -118,8 +118,6 @@
         <Compile Remove="TheRailgun2Code\Cards\Skills\TestCard.cs" />
         <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Shank.cs" />
         <None Include="TheRailgun2Code\Cards\ZOutliers\Shank.cs" />
-        <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Jolt.cs" />
-        <None Include="TheRailgun2Code\Cards\ZOutliers\Jolt.cs" />
         <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Absorb_Basic.cs" />
         <None Include="TheRailgun2Code\Cards\ZOutliers\Absorb_Basic.cs" />
         <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Zup.cs" />
@@ -131,6 +129,8 @@
         <None Include="TheRailgun2Code\Cards\ZOutliers\DischargeEX.cs" />
         <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Discharge.cs" />
         <None Include="TheRailgun2Code\Cards\ZOutliers\Discharge.cs" />
+        <Compile Remove="TheRailgun2Code\Cards\ZOutliers\Backtrack.cs" />
+        <None Include="TheRailgun2Code\Cards\ZOutliers\Backtrack.cs" />
     </ItemGroup>
 
     <ItemGroup>

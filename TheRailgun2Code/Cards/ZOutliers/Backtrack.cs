@@ -21,7 +21,7 @@ namespace TheRailgun2.TheRailgun2Code.Cards;
 [Pool(typeof(EventCardPool))]
 public class Backtrack : TheRailgun2Card
 {
-    public Backtrack() : base (1,
+    public Backtrack() : base(1,
     CardType.Skill, CardRarity.Event,
     TargetType.Self)
     {
@@ -39,7 +39,7 @@ public class Backtrack : TheRailgun2Card
             CombatManager.Instance.History.Entries
                 .OfType<BlockGainedEntry>()
                 .Where(e => e.Actor.Player == card.Owner && (e.HappenedThisTurn(CombatState) || e.HappenedLastPlayerTurn(Owner)))
-                .Sum(e => e.Amount) * 0.5m
+                .Sum(e => e.Amount / 2m)
         )
     ];
     

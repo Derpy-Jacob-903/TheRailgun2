@@ -14,8 +14,9 @@ namespace TheRailgun2.TheRailgun2Code.Extensions;
 internal static class NCharacterSelectScreenSelectCharacterPatch
 {
     [HarmonyPostfix]
-    internal static void Postfix(CharacterModel characterModel)
+    internal static void Postfix(NCharacterSelectButton charSelectButton)
     {
+        CharacterModel characterModel = charSelectButton.Character;
         if (characterModel is Character.TheRailgun2 && !RailgunTwoMainFile.RailgunModConfig.UploadMetricsFtueSeen)
             FtueMetricsCollectionForm.CreateAndShowDataCollectionForm();
     }

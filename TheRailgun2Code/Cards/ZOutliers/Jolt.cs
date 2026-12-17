@@ -15,16 +15,16 @@ public class Jolt() : TheRailgun2Card(1,
 {
     protected override IEnumerable<DynamicVar> CanonicalVars =>
     [
-        new DamageVar(3M, ValueProp.Move)
+        new DamageVar(3M, ValueProp.Move), 
+        new PowerVar<FocusedStrikePower>(1)
     ];
-    
-    public override Material CreateCustomBannerMaterial => ShaderUtils.GenerateHsv(195.2f / 360f, .0f, 1f);
 
     protected override async Task OnPlay(PlayerChoiceContext choiceContext, CardPlay cardPlay)
     {
         await DamageCmd.Attack(DynamicVars.Damage.BaseValue)
             .FromCard(cardPlay.Card, cardPlay).TargetingAllOpponents(CombatState)
             .WithHitFx("vfx/vfx_attack_slash").Execute(choiceContext);
+        await CommonActions.ApplySelf<FocusedStrikePower>(choiceContext, this);
     }
 
     protected override void OnUpgrade() => this.DynamicVars.Damage.UpgradeValueBy(3M);

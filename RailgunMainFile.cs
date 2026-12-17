@@ -36,8 +36,6 @@ public partial class RailgunTwoMainFile : Node
         var assembly = Assembly.GetExecutingAssembly();
         Godot.Bridge.ScriptManagerBridge.LookupScriptsInAssembly(assembly);
         
-        TheHeroExpansionCompat.RegisterAllForCoco();
-        
         /*var deckboxType = AccessTools.TypeByName("MoreNeow.MoreNeowCode.Relics.Complex.UnfamiliarDeckbox");
         if (deckboxType != null)
         {

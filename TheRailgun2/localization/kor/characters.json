@@ -1,0 +1,19 @@
+{
+  "THERAILGUN2-THE_RAILGUN2.title": "레일건(The Railgun)",
+  "THERAILGUN2-THE_RAILGUN2.titleObject": "미사카 미코토(Mikoto Misaka)",
+  "THERAILGUN2-THE_RAILGUN2.pronounSubject": "그녀",
+  "THERAILGUN2-THE_RAILGUN2.pronounPossessive": "그녀의 것",
+  "THERAILGUN2-THE_RAILGUN2.pronounObject": "그녀를",
+  "THERAILGUN2-THE_RAILGUN2.possessiveAdjective": "그녀의",
+  "THERAILGUN2-THE_RAILGUN2.goldMonologue": "[sine]My sisters would be proud of these riches...[/sine]",
+  "THERAILGUN2-THE_RAILGUN2.eventDeathPrevention": "I must live on for my friends!",
+  "THERAILGUN2-THE_RAILGUN2.description": "학원도시의 3위 능력자. NL 그녀는 어떻게 여기에 오게 되었는지 알지 못한다.",
+  "THERAILGUN2-THE_RAILGUN2.cardsModifierTitle": "레일건 Cards",
+  "THERAILGUN2-THE_RAILGUN2.cardsModifierDescription": "레일건 cards will now appear in rewards and shops.",
+  "THERAILGUN2-THE_RAILGUN2.aromaPrinciple": "[sine][blue]このキャラクターは知りません…すみません…[/blue][/sine]",
+  "THERAILGUN2-THE_RAILGUN2.banter.alive.endTurnPing": "C'mon, before lightning strikes twice...",
+  "THERAILGUN2-THE_RAILGUN2.banter.dead.endTurnPing": "...",
+  "THERAILGUN2-THE_RAILGUN2.shortTitle": "레일건",
+  "THERAILGUN2-THE_RAILGUN2.vampireTitle": "warmth",
+  "THERAILGUN2-THE_RAILGUN2.heartAttack": "You electrify the heart."
+}

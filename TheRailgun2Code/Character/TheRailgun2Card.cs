@@ -19,15 +19,15 @@ public abstract class TheRailgun2Card(int cost, CardType type, CardRarity rarity
     //Image size:
     //Normal art: 1000x760 (Using 500x380 should also work, it will simply be scaled.)
     //Full art: 606x852
-    private bool HasPortrait2 => ResourceLoader.Exists($"{Id.Entry.RemovePrefix().ToLowerInvariant()}_p.png".CardImagePath());
-    public override string CustomPortraitPath => HasPortrait2 ? $"{Id.Entry.RemovePrefix().ToLowerInvariant()}_p.png".CardImagePath() : $"card_p.png".CardImagePath();
+    private bool HasPortrait2 => ResourceLoader.Exists($"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath());
+    public override string CustomPortraitPath => HasPortrait2 ? $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.png".CardImagePath() : $"card.png".CardImagePath();
 
     //Smaller variants of card images for efficiency:
     //Smaller variant of fullart: 250x350
     //Smaller variant of normalart: 250x190
 
     //Uses card_portraits/card_name.png as image path. These should be smaller images.
-    public override string PortraitPath => this.HasPortrait2 ? $"{Id.Entry.ToLowerInvariant().RemovePrefix()}_p.png".CardImagePath() : BetaPortraitPath;
+    public override string PortraitPath => this.HasPortrait2 ? $"{Id.Entry.ToLowerInvariant().RemovePrefix()}.png".CardImagePath() : BetaPortraitPath;
     public override string BetaPortraitPath => $"card_p.png".CardImagePath();
 
     public static async Task DischargeCmd(PlayerChoiceContext choiceContext, CardPlay cardPlay)

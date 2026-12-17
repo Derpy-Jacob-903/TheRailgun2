@@ -44,6 +44,7 @@ public class Steelspike() : TheRailgun2Card(0,
         if (CombatState != null)
             foreach (var pp in CombatState.PlayerCreatures)
             {
+                if (pp == Owner.Creature) return;
                await PowerCmd.Apply<ThornsPower>(context, pp, DynamicVars["ThornsPower"].BaseValue, Owner.Creature, this);
             }
 
